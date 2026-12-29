@@ -23,7 +23,7 @@
 | 技能 | 说明 |
 |---|---|
 | [external-executor-plan](external-executor-plan/) | 将讨论与核查事实整理为脱离当前聊天上下文、与具体 AI 工具解耦的完整交接实施方案，修订时输出完整替代稿 |
-| [linearize-commits](linearize-commits/) | 线性化整理 git 提交历史：按「可独立 revert」划分粒度、保留原作者、严禁 `--no-verify`、校验代码零差异，并默认规范为 `type(scope): 中文描述` |
+| [linearize-commits](linearize-commits/) | 按最终意图重组原子提交，合并迭代修正、拆开独立改动。标题写变化，正文写原因和关键改动。只要求合并时不顺带整理历史 |
 | [weekly-report-generator](weekly-report-generator/) | 从 git 历史只读取证生成中文书面周报（默认上周日到今天），按独立交付分条，规避代码注释腔、口语流水账与正文复述标题 |
 
 ### 工程规范（显式加载）
