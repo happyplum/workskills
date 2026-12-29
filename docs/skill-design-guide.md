@@ -83,7 +83,7 @@ Skill 不应一次性倾倒全部细节，而应分层按需加载：
 |---|---|---|---|
 | `audit-loop` | 50 | 单文件 | 健康 |
 | `dev-standards` | 77 | 3 references | 健康（L2 分层） |
-| `external-executor-plan` | 98 | 单文件 | 健康 |
+| `external-executor-plan` | 96 | 单文件 | 健康 |
 | `linearize-commits` | 151 | 单文件 | 健康 |
 | `lzy-review-work` | 78 | 单文件 | 健康 |
 | `multi-agent-discussion` | 46 | 单文件 | 健康 |
