@@ -16,7 +16,7 @@
 |---|---|
 | [lzy-review-work](lzy-review-work/) | 按改动风险动态选择最少充分审查维度，低成本优先、复用已有验证证据（保留 `lzy-` 前缀以避免与其他工具内置的 `review-work` 冲突） |
 | [multi-agent-discussion](multi-agent-discussion/) | 正反方直接辩论、共同拟稿，每次共识后换新代理独立复核。主会话只组织和传递原文，结束后单列自己的建议 |
-| [audit-loop](audit-loop/) | 「只读审查 → 轻量二次确认 → 修复与验证 → 原审查会话温链复审」的迭代闭环，核心 PASS 后可由用户选择干净代理复核，含轮数熔断与防削弱验证保护 |
+| [audit-loop](audit-loop/) | 逐项核实发现，按需另派代理核证。修复并验证后由原审查者复审，用户可选独立新会话复核 |
 
 ### 规划与交付
 
@@ -38,5 +38,5 @@
 ## 技能间关系
 
 - `multi-agent-discussion` 用于讨论方案和厘清分歧。完整流程需要多代理、代理间通信和独立的新会话。
-- `lzy-review-work` 与 `audit-loop` 互补：前者决定单轮审查启用哪些维度和验证强度，后者负责将二次确认的问题经「修 → 原会话温链复审」收敛至通过，并支持核心 PASS 后可选干净代理复核。
+- `lzy-review-work` 按风险决定单轮审查的范围和深度。`audit-loop` 负责跟进修复与复审，允许保留非阻断建议。
 - `dev-standards` 与 `vue-standards` 相互独立：`vue-standards` 完全自包含，不依赖先加载 `dev-standards`。
