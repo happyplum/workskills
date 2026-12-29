@@ -16,6 +16,7 @@
 ├── external-executor-plan/          # 脱离聊天与工具的完整外部交接方案
 ├── linearize-commits/               # 线性化整理 git 提交历史与提交信息规范
 ├── lzy-review-work/                 # 按风险动态选择维度的完成工作审查
+├── multi-agent-discussion/          # 正反方直接辩论，每次共识后换新代理独立复核
 ├── vue-standards/                   # 自包含 Vue 3 + Element Plus 工程规范（显式加载）
 └── weekly-report-generator/         # 从 git 历史生成书面中文周报
 ```
