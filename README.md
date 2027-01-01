@@ -23,7 +23,7 @@
 | 技能 | 说明 |
 |---|---|
 | [external-executor-plan](external-executor-plan/) | 将讨论与核查事实整理为脱离当前聊天上下文、与具体 AI 工具解耦的完整交接实施方案，修订时输出完整替代稿 |
-| [swarm-development](swarm-development/) | 主会话核对需求覆盖、决策并验收，业务会话按需再分工。选读[后端分工、管理端漏改与验收案例](swarm-development/examples.md) |
+| [multi-session-orchestration](multi-session-orchestration/) | 按业务方向组织独立会话，主会话统筹决策和验收，各业务会话按需派子代理。选读[后端分工、管理端漏改与验收案例](multi-session-orchestration/examples.md) |
 | [linearize-commits](linearize-commits/) | 按最终意图重组原子提交，合并迭代修正、拆开独立改动。标题写变化，正文写原因和关键改动。只要求合并时不顺带整理历史 |
 | [weekly-report-generator](weekly-report-generator/) | 从 git 历史只读取证生成中文书面周报（默认上周日到今天），按独立交付分条，规避代码注释腔、口语流水账与正文复述标题 |
 
@@ -39,6 +39,7 @@
 ## 技能间关系
 
 - `multi-agent-discussion` 用于讨论方案和厘清分歧。完整流程需要多代理、代理间通信和独立的新会话。
-- `swarm-development` 用于按业务方向协作交付。需要专门辩论方案时可用 `multi-agent-discussion`，只需审查现有改动时用 `lzy-review-work`。
+- 「多会话协作」「安排业务会话，你负责统筹」使用 `multi-session-orchestration`。单说「swarm it」只在当前会话内组织子代理。两者可以组合，由各业务会话自行调度子代理。
+- 需要专门辩论方案时可用 `multi-agent-discussion`，只需审查现有改动时用 `lzy-review-work`。
 - `lzy-review-work` 按风险决定单轮审查的范围和深度。`audit-loop` 负责跟进修复与复审，允许保留非阻断建议。
 - `dev-standards` 与 `vue-standards` 相互独立：`vue-standards` 完全自包含，不依赖先加载 `dev-standards`。
