@@ -23,7 +23,7 @@
 | 技能 | 说明 |
 |---|---|
 | [external-executor-plan](external-executor-plan/) | 将讨论与核查事实整理为脱离当前聊天上下文、与具体 AI 工具解耦的完整交接实施方案，修订时输出完整替代稿 |
-| [swarm-development](swarm-development/) | 按业务需要组织协作。主会话理解需求、决策和验收，业务会话持续负责各自方向，自行决定是否再分工 |
+| [swarm-development](swarm-development/) | 主会话核对需求覆盖、决策并验收，业务会话按需再分工。选读[后端分工、管理端漏改与验收案例](swarm-development/examples.md) |
 | [linearize-commits](linearize-commits/) | 按最终意图重组原子提交，合并迭代修正、拆开独立改动。标题写变化，正文写原因和关键改动。只要求合并时不顺带整理历史 |
 | [weekly-report-generator](weekly-report-generator/) | 从 git 历史只读取证生成中文书面周报（默认上周日到今天），按独立交付分条，规避代码注释腔、口语流水账与正文复述标题 |
 
