@@ -87,6 +87,6 @@ Skill 不应一次性倾倒全部细节，而应分层按需加载：
 | `linearize-commits` | 75 | 单文件 | 健康 |
 | `lzy-review-work` | 78 | 单文件 | 健康 |
 | `multi-agent-discussion` | 46 | 单文件 | 健康 |
-| `multi-session-orchestration` | 64 | 单文件规则，另附选读 examples.md | 健康 |
+| `multi-session-orchestration` | 62 | 单文件规则，另附选读 examples.md | 健康 |
 | `vue-standards` | 55 | 4 references | 健康（L2 分层） |
 | `weekly-report-generator` | 135 | 单文件 | 健康 |
