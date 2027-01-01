@@ -17,7 +17,7 @@
 ├── linearize-commits/               # 线性化整理 git 提交历史与提交信息规范
 ├── lzy-review-work/                 # 按风险动态选择维度的完成工作审查
 ├── multi-agent-discussion/          # 正反方直接辩论，每次共识后换新代理独立复核
-├── swarm-development/               # 按职责并行开发，隔离会话上下文，按版本交测
+├── swarm-development/               # 按业务方向灵活分工，主会话决策与验收
 ├── vue-standards/                   # 自包含 Vue 3 + Element Plus 工程规范（显式加载）
 └── weekly-report-generator/         # 从 git 历史生成书面中文周报
 ```
